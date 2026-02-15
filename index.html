@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Visualization Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>3D Visualization Artist</h1>
+            <p>Bringing imagination to life through 3D art and architecture.</p>
+            <div style="position:relative;aspect-ratio:16/9;max-width:800px;margin:30px auto;">
+                <iframe loading="lazy" title="Gumlet video player"
+                    src="https://play.gumlet.io/embed/696590c56a1e75f7ab0a0854?background=false&autoplay=false&loop=false&disable_player_controls=false"
+                    style="border:none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen;">
+                </iframe>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="compositions">
+            <h2>Compositions</h2>
+            <p class="section-description">Responsible for compositing 3D elements with live-action footage to achieve
+                seamless and realistic integration.</p>
+
+            <div class="composition-labels">
+                <span>Start</span>
+                <span>Middle</span>
+                <span>End</span>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Anjo -->
+                <div class="gallery-item">
+                    <img src="Still anjo_inicio.jpg" alt="Anjo - Initial" loading="lazy">
+                    <div class="overlay">Anjo - Initial</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still anjo_meio.jpg" alt="Anjo - Middle" loading="lazy">
+                    <div class="overlay">Anjo - Middle</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still anjo_final.jpg" alt="Anjo - Final" loading="lazy">
+                    <div class="overlay">Anjo - Final</div>
+                </div>
+
+                <!-- Helicoptero -->
+                <div class="gallery-item">
+                    <img src="Still helicoptero inicio.jpg" alt="Helicoptero - Initial" loading="lazy">
+                    <div class="overlay">Helicoptero - Initial</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still helicoptero meio.jpg" alt="Helicoptero - Middle" loading="lazy">
+                    <div class="overlay">Helicoptero - Middle</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still helicoptero final.jpg" alt="Helicoptero - Final" loading="lazy">
+                    <div class="overlay">Helicoptero - Final</div>
+                </div>
+
+                <!-- Plataforma 3 -->
+                <div class="gallery-item">
+                    <img src="Still plataforma 3 inicio.jpg" alt="Plataforma 3 - Initial" loading="lazy">
+                    <div class="overlay">Plataforma 3 - Initial</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still plataforma 3 meio.jpg" alt="Plataforma 3 - Middle" loading="lazy">
+                    <div class="overlay">Plataforma 3 - Middle</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still plataforma 3 final.jpg" alt="Plataforma 3 - Final" loading="lazy">
+                    <div class="overlay">Plataforma 3 - Final</div>
+                </div>
+
+                <!-- Plataforma 1 -->
+                <div class="gallery-item">
+                    <img src="Still plataforma 1 inicio.jpg" alt="Plataforma 1 - Initial" loading="lazy">
+                    <div class="overlay">Plataforma 1 - Initial</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still plataforma 1 meio.jpg" alt="Plataforma 1 - Middle" loading="lazy">
+                    <div class="overlay">Plataforma 1 - Middle</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="Still plataforma 1 final.jpg" alt="Plataforma 1 - Final" loading="lazy">
+                    <div class="overlay">Plataforma 1 - Final</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="architecture">
+            <h2>Architecture Visualization</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="room 1.jpg" alt="Living Room 1" loading="lazy">
+                    <div class="overlay">Living Room 1</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="room 2.jpg" alt="Room 2" loading="lazy">
+                    <div class="overlay">Room 2</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="room 3.jpg" alt="Room 3" loading="lazy">
+                    <div class="overlay">Room 3</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 3D Visualization Artist. All rights reserved.</p>
+            <div class="social-links">
+                <!-- Add social links here if available -->
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
